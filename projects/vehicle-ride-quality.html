@@ -1,0 +1,127 @@
+<!DOCTYPE HTML>
+<!--
+	Portfolio for Filippo Ricci
+	Based on "Read Only" by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html>
+	<head>
+		<title>Validation of Simplified Vehicle Models for Ride Quality Assessment &mdash; Filippo Ricci</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<meta name="description" content="Validation of Simplified Vehicle Models for Ride Quality Assessment" />
+		<link rel="stylesheet" href="../assets/css/main.css" />
+	</head>
+	<body class="is-preload">
+
+		<!-- Header -->
+			<section id="header">
+				<header>
+					<span class="image avatar"><img src="../images/avatar.jpg" alt="Filippo Ricci" /></span>
+					<h1 id="logo"><a href="../index.html">Filippo Ricci</a></h1>
+					<p>Mechanical Engineer<br />
+					Simulation &amp; Data-driven analysis</p>
+				</header>
+				<nav id="nav">
+					<ul>
+						<li><a href="../index.html#about">About</a></li>
+						<li><a href="../index.html#experience">Experience</a></li>
+						<li><a href="../index.html#education">Education</a></li>
+						<li><a href="../index.html#skills">Skills</a></li>
+						<li><a href="../index.html#projects" class="active">Projects</a></li>
+						<li><a href="../index.html#hobbies">Hobbies</a></li>
+						<li><a href="../index.html#contact">Contact</a></li>
+					</ul>
+				</nav>
+				<footer>
+					<ul class="icons">
+						<li><a href="https://www.linkedin.com/in/filippo-ricci-fr/" target="_blank" rel="noopener" class="icon brands fa-linkedin-in"><span class="label">LinkedIn</span></a></li>
+						<li><a href="mailto:filippo.ricci.fr@gmail.com" class="icon solid fa-envelope"><span class="label">Email</span></a></li>
+					</ul>
+				</footer>
+			</section>
+
+		<!-- Wrapper -->
+			<div id="wrapper">
+
+				<!-- Main -->
+					<div id="main">
+
+						<section id="project">
+							<div class="image main" data-position="center">
+								<img src="../images/validation.jpg" alt="" />
+							</div>
+							<div class="container">
+								<p><a href="../index.html#projects" class="button small alt icon solid fa-arrow-left">Back to projects</a></p>
+								<header class="major">
+									<h2>Validation of Simplified Vehicle Models for Ride Quality Assessment</h2>
+									<p><strong>Software:</strong> MATLAB, ADAMS/Car &nbsp;&middot;&nbsp; 2026</p>
+								</header>
+
+								<h3>Overview</h3>
+								<p>Simulation-driven modelling and data sampling to validate low-DOF vehicle models against multibody references for ride quality assessment on uneven terrains.</p>
+
+								<h3>Challenge</h3>
+								<p>Full multibody vehicle models (such as those built in ADAMS/Car) give accurate ride quality predictions, but they are slow to set up and expensive to run. In early-stage design, engineers need to sweep many suspension configurations and road profiles quickly, and waiting on high-fidelity simulations for every iteration becomes a bottleneck. The question was whether a much simpler, low-degree-of-freedom model could deliver ride quality metrics that are reliable enough to support those early decisions.</p>
+
+								<h3>Approach</h3>
+								<ul>
+									<li>Developed a family of simplified ride models in MATLAB with increasing complexity, from quarter-car to half- and full-vehicle formulations.</li>
+									<li>Used a multibody reference vehicle in ADAMS/Car to act as the high-fidelity benchmark.</li>
+									<li>Generated uneven-terrain road inputs and ran both model types across a structured sampling of speeds and road profiles.</li>
+									<li>Compared outputs using standard ride quality metrics (e.g. weighted vertical acceleration) and quantified deviation against the multibody reference.</li>
+									<li>Identified which degrees of freedom actually matter for ride quality, and which could be dropped without significant loss of accuracy.</li>
+								</ul>
+
+								<h3>Results</h3>
+								<ul>
+									<li><strong>87% reduction</strong> in simulation time compared to the full multibody model.</li>
+									<li>Ride quality metrics within <strong>8% deviation</strong> of the multibody reference.</li>
+									<li>A validated, lightweight modelling workflow suited to fast design iteration and large parameter sweeps.</li>
+									<li>Formed the basis of my M.Sc. thesis, <em>&ldquo;Multi-resolution vehicle models applied on fast ride quality simulations.&rdquo;</em></li>
+								</ul>
+
+								<h3>What I have learned</h3>
+								<ul>
+									<li><strong>Critical thinking about model fidelity:</strong> learning to question how much detail a model really needs, and to justify simplifications with data rather than intuition.</li>
+									<li><strong>Independent research:</strong> planning and driving a long-term project on my own, from literature review to final validation.</li>
+									<li><strong>Structured validation:</strong> designing fair comparisons between models and being honest about where a simplified model stops being reliable.</li>
+									<li><strong>Technical communication:</strong> presenting complex vehicle dynamics results clearly to supervisors and in my written thesis.</li>
+								</ul>
+
+								<!-- Add extra images here, e.g.:
+								<span class="image fit"><img src="../images/your-extra-image.jpg" alt="" /></span>
+								-->
+
+								<hr />
+								<p><a href="../index.html#projects" class="button small alt icon solid fa-arrow-left">Back to projects</a></p>
+							</div>
+						</section>
+
+					</div>
+
+				<!-- Footer -->
+					<section id="footer">
+						<div class="container">
+							<ul class="copyright">
+								<li>&copy; Filippo Ricci. All rights reserved.</li><li>Design: <a href="http://html5up.net">HTML5 UP</a></li>
+							</ul>
+						</div>
+					</section>
+
+			</div>
+
+		</div>
+
+		<!-- Scripts -->
+			<script src="../assets/js/jquery.min.js"></script>
+			<script src="../assets/js/jquery.scrollex.min.js"></script>
+			<script src="../assets/js/jquery.scrolly.min.js"></script>
+			<script src="../assets/js/browser.min.js"></script>
+			<script src="../assets/js/breakpoints.min.js"></script>
+			<script src="../assets/js/util.js"></script>
+			<script src="../assets/js/main.js"></script>
+
+	</body>
+</html>

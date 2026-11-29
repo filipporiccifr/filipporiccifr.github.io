@@ -1,0 +1,64 @@
+// Misc.
+	$misc: (
+		z-index-base:		10000,
+		header-side:		'left'
+	);
+
+// Duration.
+	$duration: (
+		header:				0.5s,
+		transition:			0.2s
+	);
+
+// Size.
+	$size: (
+		border-radius:		5px,
+		border-width:		2px,
+		element-height:		2.75em,
+		element-margin:		2.25em,
+		container-width:	45em
+	);
+
+// Font.
+	$font: (
+		family:				('Lato', sans-serif),
+		family-fixed:		('Source Code Pro', monospace),
+		weight:				400,
+		weight-bold:		700
+	);
+
+// Palette.
+	$palette: (
+		bg:					#fff,
+		fg:					#5b6472,
+		fg-bold:			#1f2532,
+		fg-light:			#9aa3b0,
+		border:				#eceff3,
+		border-bg:			#f8f9fb,
+		border2:			#e2e6ec,
+		border2-bg:			#eceff3,
+		border3:			#d7dce3,
+		border3-bg:			#e6e9ef,
+
+		accent1: (
+			bg:				#4361ee,
+			fg-bold:		#ffffff,
+			fg:				mix(#4361ee, #ffffff, 25%),
+			fg-light:		mix(#4361ee, #ffffff, 40%)
+		),
+
+		accent2: (
+			bg:				#64748b,
+			fg-bold:		#ffffff,
+			fg:				mix(#64748b, #ffffff, 25%),
+			fg-light:		mix(#64748b, #ffffff, 40%)
+		),
+
+		header: (
+			bg:				#141a2e,
+			fg-bold:		#ffffff,
+			fg:				mix(#141a2e, #ffffff, 25%),
+			fg-light:		mix(#141a2e, #ffffff, 40%),
+			border:			mix(#141a2e, #ffffff, 90%)
+		)
+	);

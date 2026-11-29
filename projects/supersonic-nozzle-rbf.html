@@ -1,0 +1,125 @@
+<!DOCTYPE HTML>
+<!--
+	Portfolio for Filippo Ricci
+	Based on "Read Only" by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html>
+	<head>
+		<title>RBF Functions for Supersonic Nozzle Flow Analysis &mdash; Filippo Ricci</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<meta name="description" content="RBF Functions for Supersonic Nozzle Flow Analysis" />
+		<link rel="stylesheet" href="../assets/css/main.css" />
+	</head>
+	<body class="is-preload">
+
+		<!-- Header -->
+			<section id="header">
+				<header>
+					<span class="image avatar"><img src="../images/avatar.jpg" alt="Filippo Ricci" /></span>
+					<h1 id="logo"><a href="../index.html">Filippo Ricci</a></h1>
+					<p>Mechanical Engineer<br />
+					Simulation &amp; Data-driven analysis</p>
+				</header>
+				<nav id="nav">
+					<ul>
+						<li><a href="../index.html#about">About</a></li>
+						<li><a href="../index.html#experience">Experience</a></li>
+						<li><a href="../index.html#education">Education</a></li>
+						<li><a href="../index.html#skills">Skills</a></li>
+						<li><a href="../index.html#projects" class="active">Projects</a></li>
+						<li><a href="../index.html#hobbies">Hobbies</a></li>
+						<li><a href="../index.html#contact">Contact</a></li>
+					</ul>
+				</nav>
+				<footer>
+					<ul class="icons">
+						<li><a href="https://www.linkedin.com/in/filippo-ricci-fr/" target="_blank" rel="noopener" class="icon brands fa-linkedin-in"><span class="label">LinkedIn</span></a></li>
+						<li><a href="mailto:filippo.ricci.fr@gmail.com" class="icon solid fa-envelope"><span class="label">Email</span></a></li>
+					</ul>
+				</footer>
+			</section>
+
+		<!-- Wrapper -->
+			<div id="wrapper">
+
+				<!-- Main -->
+					<div id="main">
+
+						<section id="project">
+							<div class="image main" data-position="center">
+								<img src="../images/nozzle.jpg" alt="" />
+							</div>
+							<div class="container">
+								<p><a href="../index.html#projects" class="button small alt icon solid fa-arrow-left">Back to projects</a></p>
+								<header class="major">
+									<h2>RBF Functions for Supersonic Nozzle Flow Analysis</h2>
+									<p><strong>Software:</strong> Ansys Fluent, Python &nbsp;&middot;&nbsp; 2023</p>
+								</header>
+
+								<h3>Overview</h3>
+								<p>Numerical modelling and post-processing of a supersonic flow in a high-end nozzle, applying RBF functions to fluid dynamic analysis.</p>
+
+								<h3>Challenge</h3>
+								<p>Supersonic nozzle flows involve shocks, expansion waves and strong gradients that make CFD simulations sensitive to geometry. Exploring geometric variants normally requires remeshing for each one, which is slow and can introduce numerical noise. The goal was to apply radial basis function (RBF) mesh morphing to study how geometry changes affect the flow, efficiently and consistently.</p>
+
+								<h3>Approach</h3>
+								<ul>
+									<li>Set up a CFD model of a supersonic nozzle in Ansys Fluent with appropriate compressible-flow settings and boundary conditions.</li>
+									<li>Applied RBF mesh morphing to modify the nozzle geometry directly on the existing mesh, without full remeshing.</li>
+									<li>Ran simulations across a set of geometric variants.</li>
+									<li>Wrote Python scripts to automate post-processing and compare key flow quantities such as Mach number distribution, pressure and thrust-related parameters.</li>
+								</ul>
+
+								<h3>Results</h3>
+								<ul>
+									<li>Demonstrated a fast, consistent workflow for exploring nozzle geometry variants.</li>
+									<li>Quantified how specific geometric changes influence the supersonic flow field.</li>
+									<li>Built reusable Python post-processing tools for automated result comparison.</li>
+								</ul>
+
+								<h3>What I have learned</h3>
+								<ul>
+									<li><strong>Professional work habits:</strong> adapting to an industry environment with deadlines, client expectations and quality standards.</li>
+									<li><strong>Attention to detail:</strong> handling sensitive compressible-flow simulations where small setup errors lead to very different results.</li>
+									<li><strong>Automation mindset:</strong> recognising repetitive tasks and scripting them in Python to save time and reduce mistakes.</li>
+									<li><strong>Learning fast:</strong> getting up to speed with a specialised technique (RBF mesh morphing) and applying it on a real case.</li>
+								</ul>
+
+								<!-- Add extra images here, e.g.:
+								<span class="image fit"><img src="../images/your-extra-image.jpg" alt="" /></span>
+								-->
+
+								<hr />
+								<p><a href="../index.html#projects" class="button small alt icon solid fa-arrow-left">Back to projects</a></p>
+							</div>
+						</section>
+
+					</div>
+
+				<!-- Footer -->
+					<section id="footer">
+						<div class="container">
+							<ul class="copyright">
+								<li>&copy; Filippo Ricci. All rights reserved.</li><li>Design: <a href="http://html5up.net">HTML5 UP</a></li>
+							</ul>
+						</div>
+					</section>
+
+			</div>
+
+		</div>
+
+		<!-- Scripts -->
+			<script src="../assets/js/jquery.min.js"></script>
+			<script src="../assets/js/jquery.scrollex.min.js"></script>
+			<script src="../assets/js/jquery.scrolly.min.js"></script>
+			<script src="../assets/js/browser.min.js"></script>
+			<script src="../assets/js/breakpoints.min.js"></script>
+			<script src="../assets/js/util.js"></script>
+			<script src="../assets/js/main.js"></script>
+
+	</body>
+</html>
